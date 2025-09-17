@@ -1,0 +1,10 @@
+<!doctype html>
+<html>
+<head>
+<title>internal and external hyperlink</title>
+</head>
+<body>
+<h1>internal hyper link</h1>
+<a href="https://www.google.com">goggle-1</a>
+</body>
+</html>
